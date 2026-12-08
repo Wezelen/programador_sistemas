@@ -1,0 +1,123 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.7;
+    padding: 40px 20px;
+}
+
+/* TÍTULO PRINCIPAL */
+h1 {
+    text-align: center;
+    color: #38bdf8;
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* TÍTULOS DAS SEÇÕES */
+h3 {
+    color: #7dd3fc;
+    font-size: 1.5rem;
+    margin: 30px 0 20px;
+    text-transform: capitalize;
+}
+
+/* LINHAS DIVISÓRIAS */
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #38bdf8,
+        transparent
+    );
+    margin: 25px 0;
+}
+
+/* LISTAS */
+ul, ol {
+    background: #1e293b;
+    padding: 25px 25px 25px 50px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+li {
+    margin-bottom: 20px;
+    padding: 10px;
+    transition: 0.3s ease;
+}
+
+li:last-child {
+    margin-bottom: 0;
+}
+
+li:hover {
+    background: #27364d;
+    border-radius: 8px;
+    transform: translateX(5px);
+}
+
+/* DESCRIÇÕES */
+dd {
+    margin: 8px 0 0 10px;
+    color: #cbd5e1;
+    font-size: 0.95rem;
+}
+
+/* DESTAQUE DOS COMANDOS */
+code {
+    background: #0f172a;
+    color: #38bdf8;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 0.95rem;
+    border: 1px solid #334155;
+}
+
+/* ESPAÇAMENTO DOS COMANDOS */
+br {
+    display: block;
+    content: "";
+    margin-bottom: 8px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h3 {
+        font-size: 1.25rem;
+    }
+
+    ul, ol {
+        padding: 15px 15px 15px 35px;
+    }
+
+    li {
+        padding: 8px;
+        overflow-wrap: anywhere;
+    }
+
+    code {
+        font-size: 0.85rem;
+    }
+}
