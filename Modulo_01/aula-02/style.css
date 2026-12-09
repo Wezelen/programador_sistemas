@@ -86,38 +86,3 @@ code {
     font-size: 0.95rem;
     border: 1px solid #334155;
 }
-
-/* ESPAÇAMENTO DOS COMANDOS */
-br {
-    display: block;
-    content: "";
-    margin-bottom: 8px;
-}
-
-/* RESPONSIVIDADE */
-@media (max-width: 600px) {
-    body {
-        padding: 20px 12px;
-    }
-
-    h1 {
-        font-size: 1.8rem;
-    }
-
-    h3 {
-        font-size: 1.25rem;
-    }
-
-    ul, ol {
-        padding: 15px 15px 15px 35px;
-    }
-
-    li {
-        padding: 8px;
-        overflow-wrap: anywhere;
-    }
-
-    code {
-        font-size: 0.85rem;
-    }
-}
