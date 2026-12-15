@@ -26,7 +26,7 @@ valores_fixos = ("Wezelen", 28, 99.90, True, compras, valores)
 ficha_usuario = {"nome": "Wezelen", "idade": 28, "maiorIdade": True, "ativo": False}
 
 # Função
-def apresentar(nome)
+def apresentar(nome):
     print(f"Olá, meu nome é {nome}.")
 
 apresentar(nome_usuario)
